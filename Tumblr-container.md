@@ -1,4 +1,4 @@
-9## Tumblr container
+## Tumblr container
 
 This is a bizarre component that shares a number of attributes with the default Backbone model. Even though it doesn't require a template or view element it defines a "default selector": `[prima-component="${componentName}"]` which allows it to be queried, presumably this is if it is assigned a `rootEl`. It also has "container" and "data" as properties with getters and setters. Data seems to be fetched from a directory or url-like string, e.g., `get('Components/Peepr')` and then passed into sub-components. This component is typically used to manage popovers, such as activity and notification popovers bound to Tumblr's nav icons. It has a large list of useful methods for automagically managing popover css attributes such as its position and classes.
 
