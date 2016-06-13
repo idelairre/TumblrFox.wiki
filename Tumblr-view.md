@@ -1,5 +1,3 @@
-## Tumblr Backbone view
-
 Below is an example of a typical TumblrFox component that expands Tumblr's proprietary Backbone view. Two things are noticeable immediately that seperate this from normal Backbone views:
 
 * There is a `subviews` hash which includes variables and dependencies to pass to child components
