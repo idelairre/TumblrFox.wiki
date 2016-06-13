@@ -1,5 +1,3 @@
-## Mixins
-
 Tumblr mixins function just like React mixins used to: you declare them in an array before your initialization block and they pass methods and properties into your view.
 
 Below is an example mixin that appends Tumblr's "Knight Rider" rainbow loader bar to a drop down component (I would have called it the "Pride Loader" myself):
