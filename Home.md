@@ -13,6 +13,16 @@ Documentation about Tumblr components is mostly for myself and anyone interested
 
 ## Experimental (unstable) features
 
-+ Save and restore cache
-+ Full text search for likes
-+ Sync cache to Firebase
++ Save and restore cache (mostly stable: maximum cache tested was 130mb)
++ Full text search for likes (somewhat stable: at 30,000+ posts it performs slowly and becomes a memory hog)
++ Sync cache to Firebase (unstable: breaks on 20,000+ likes)
+
+## Note on caching
+
+It is possible to use TumblrFox without caching upfront since any new likes and followers are automatically synced to its cache. However, if you want TumblrFox to access all your likes throughout time you'll have to run the caching process. 
+
+## Options
+
+To enable experimental features, perform caching functions, or set options mosey on to TumblrFox's extension view.
+
+![](https://66.media.tumblr.com/5a25141177f7ec0a185ac4bf3a1fe310/tumblr_inline_o8abzh1OgO1qcc1rk_500.png)
