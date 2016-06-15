@@ -1,6 +1,6 @@
 ## About
 
-This wiki documents TunblrFox's features and provides some notes about their implementation. It is also meant to provide fair warning about any issues they might have.
+This wiki documents TumblrFox's features and provides some notes about their implementation. It is also meant to provide fair warning about any issues they might have.
 
 Documentation about Tumblr components is mostly for myself and anyone interested in seeing what is hanging around the Tumblr window object. It would not make sense to outright steal Tumblr's code since it is very minified/uglified and hard to read but it can provide inspiration for developing pure Backbone apps that are not dependent on frameworks such as Marionette or Thorax.
 
@@ -27,6 +27,6 @@ To enable experimental features, perform caching functions, or set options mosey
 
 ![](https://66.media.tumblr.com/5a25141177f7ec0a185ac4bf3a1fe310/tumblr_inline_o8abzh1OgO1qcc1rk_500.png)
 
-+ Enable logging: enabling logging will print Tumblr Backbone events to the console. This can be useful for debugging and error reporting. Enabling will cause a small hit to performance since printing to the console is somewhat expensive.
++ Enable logging: enabling will print all Tumblr Backbone events to the console. This can be useful for debugging and error reporting. Enabling will cause a small hit to performance since printing to the console is somewhat expensive.
 + Set user: defaults to the user you logged in with. Manually set this if you have multiple Tumblr logins
 + Use default api keys: at the moment TumblrFox has less than 10 users, however, if TumblrFox has somehow reached Tumblr's request limit you can set it to use different api keys.
