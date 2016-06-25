@@ -35,4 +35,6 @@ To enable experimental features, perform caching functions, or set options mosey
 
 ## Experimental
 
-+ 
++ Enable full text search: enables full text search using Fuse. Otherwise it defaults to searching by tags. Currently limited to only 4000 posts (there will be a feature added soon to change this since people's memory might differ between computers). TumblrFox applies the filters you set before initializing Fuse so the search covers as many posts as possible.
+
++ Save cache via Firebase: uses Google's Firebase service to back up and restore posts. This is useful if you find you need to reset your cache often or use TumblrFox on multiple computers. Currently has data limits and can become wonky on 20,000+ posts.
