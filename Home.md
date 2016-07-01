@@ -6,7 +6,7 @@ Documentation about Tumblr components is mostly for myself and anyone interested
 
 ## Note on caching
 
-In order to search and filter your likes TumblrFox has to undergo a large upfront caching process. It is possible to use TumblrFox without caching upfront since any new likes and followers are automatically synced. Unfortunately, if you want TumblrFox to access all your likes throughout time you'll have to run the caching process. Fortunately, you pretty much only have to do this once and the extension has several ways to mitigate the pain of expanding/restoring your cache after the first run.
+In order to search and filter your likes TumblrFox has to undergo a large upfront caching process. It is possible to use TumblrFox without caching upfront since any new likes and followers are automatically synced. Unfortunately, if you want TumblrFox to access all your likes throughout time you'll have to run the caching process. Fortunately, you pretty much only have to do this once and the extension has [several ways of mitigating the pain](https://github.com/idelairre/TumblrFox/wiki#saving-syncing-uploading-and-restoring-data) of expanding/restoring your cache after the first run.
 
 ## Features
 
